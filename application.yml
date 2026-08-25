@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: rikkeipay-tracing-service
+
+rikkeipay:
+  langfuse:
+    # API Keys duoc cau hinh qua bien moi truong, ho tro default fallback cho moi truong dev
+    public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-1234567890abcdef}
+    secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-0987654321fedcba}
+    host: ${LANGFUSE_HOST:https://cloud.langfuse.com}
